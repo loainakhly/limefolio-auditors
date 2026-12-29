@@ -1,0 +1,295 @@
+{
+"AB SICAV": {
+"auditor": "EY",
+"end": "2025-05-31",
+"source": "https://docs.extraetf.com/download/LU3322521785/en/AR/"
+},
+"ABRDN III ICAV": {
+"auditor": "KPMG",
+"end": "2024-11-30",
+"source": "https://docs.extraetf.com/download/IE000GGQK173/en/AR/"
+},
+"ALLIANZ GLOBAL INVESTORS ETF ICAV": {},
+"ALPHA UCITS SICAV": {},
+"AMERICAN CENTURY ICAV": {},
+"AMUNDI ETF ICAV": {
+"auditor": "PwC",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0001DKJVC2/en/AR/"
+},
+"AMUNDI INDEX SOLUTIONS": {
+"auditor": "PwC",
+"end": "2025-09-30",
+"reports": [
+"https://www.amundi.lu/dl/doc/annual-report/LU0908500753/ENG/LUX/"
+],
+"source": "https://www.amundi.lu/dl/doc/annual-report/LU0908500753/ENG/LUX/"
+},
+"ARK INVEST UCITS ICAV": {
+"auditor": "Deloitte",
+"end": "2025-06-30",
+"reports": [
+"https://dokumenty.analizy.pl/pobierz/etf/E_ARKIC005_A_USD/RR/2025-06-30"
+],
+"source": "https://dokumenty.analizy.pl/pobierz/etf/E_ARKIC005_A_USD/RR/2025-06-30"
+},
+"BNP PARIBAS EASY": {
+"auditor": "Deloitte",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0000VX9GN7/en/AR/"
+},
+"BNY ETF ICAV": {},
+"COINSHARES ICAV": {},
+"COLUMBIA THREADNEEDLE (IRL) ICAV": {},
+"CONNECT ETFS ICAV": {},
+"DIMENSIONAL FUNDS ICAV": {},
+"FIDELITY UCITS ICAV": {
+"auditor": "Deloitte",
+"end": "2026-01-31",
+"source": "https://docs.extraetf.com/download/IE0001Y8K1A5/en/AR/"
+},
+"FIDELITY UCITS II ICAV": {
+"auditor": "Deloitte",
+"end": "2026-01-31",
+"source": "https://docs.extraetf.com/download/IE00048UULY2/en/AR/"
+},
+"FINEX FUNDS ICAV": {},
+"FIRST TRUST GLOBAL FUNDS ICAV": {
+"auditor": "PwC",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0001R850E1/en/AR/"
+},
+"FRANKLIN TEMPLETON ICAV": {
+"auditor": "PwC",
+"end": "2026-06-30",
+"source": "https://docs.extraetf.com/download/IE0001T0BHM5/en/AR/"
+},
+"GLOBAL X ETFS ICAV": {
+"auditor": "PwC",
+"end": "2026-06-30",
+"source": "https://docs.extraetf.com/download/IE0000XTDDA8/en/AR/"
+},
+"GLOBAL X ETFS II ICAV": {
+"auditor": "PwC",
+"end": "2026-06-30",
+"source": "https://docs.extraetf.com/download/IE00094FRAA6/en/AR/"
+},
+"GOLDMAN SACHS ETF ICAV": {},
+"HANETF ICAV": {
+"auditor": "EY",
+"end": "2026-03-31",
+"reports": [
+"https://dokumenty.analizy.pl/pobierz/etf/E_HICAV017_A_EUR/RR/2026-03-31"
+],
+"source": "https://dokumenty.analizy.pl/pobierz/etf/E_HICAV017_A_EUR/RR/2026-03-31"
+},
+"HANETF II ICAV": {},
+"HSBC ETFS PLC": {
+"auditor": "PwC",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0000378O66/en/AR/"
+},
+"HSBC GLOBAL FUNDS ICAV": {
+"auditor": "KPMG",
+"end": "2026-01-01",
+"source": "https://docs.extraetf.com/download/IE0004A007J3/en/AR/"
+},
+"HSBC GLOBAL LIQUIDITY FUNDS PLC": {
+"auditor": "PwC",
+"end": "2026-04-30",
+"source": "https://docs.extraetf.com/download/IE000J4HXHK1/en/AR/"
+},
+"IMGP": {
+"auditor": "PwC",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/LU2951555585/en/AR/"
+},
+"INVESCO MARKETS II PLC": {
+"auditor": "PwC",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0000QLH0G6/en/AR/"
+},
+"INVESCO MARKETS III PLC": {
+"auditor": "KPMG",
+"end": "2025-09-30",
+"source": "https://docs.extraetf.com/download/IE0009D6K2A2/en/AR/"
+},
+"INVESCO MARKETS IV ICAV": {
+"auditor": "PwC",
+"end": "2026-06-30",
+"source": "https://docs.extraetf.com/download/IE0005KNCL90/en/AR/"
+},
+"INVESCO MARKETS PLC": {
+"auditor": "KPMG",
+"end": "2025-11-30",
+"source": "https://docs.extraetf.com/download/IE0000FCGYF9/en/AR/"
+},
+"ISHARES II PLC": {
+"auditor": "Deloitte",
+"end": "2025-10-31",
+"source": "https://docs.extraetf.com/download/IE0003NVF3Y3/en/AR/"
+},
+"ISHARES III PLC": {
+"auditor": "Deloitte",
+"end": "2026-06-30",
+"source": "https://www.blackrock.com/gls-download/literature/annual-report/ishares-iii-plc-en-annual-report-2026.pdf"
+},
+"ISHARES IV PLC": {
+"auditor": "Deloitte",
+"end": "2026-05-31",
+"source": "https://www.blackrock.com/gls-download/literature/annual-report/ishares-iv-plc-en-annual-report-2026.pdf"
+},
+"ISHARES PLC": {
+"auditor": "Deloitte",
+"end": "2026-02-28",
+"source": "https://www.blackrock.com/il/intermediaries/en/literature/annual-report/ishares-plc-annual-report-en-28-feb-26.pdf"
+},
+"ISHARES V PLC": {
+"auditor": "Deloitte",
+"end": "2025-11-30",
+"source": "https://docs.extraetf.com/download/IE0000UJ3480/en/AR/"
+},
+"ISHARES VI PLC": {
+"auditor": "Deloitte",
+"end": "2026-03-31",
+"source": "https://docs.extraetf.com/download/IE0001OGLP52/en/AR/"
+},
+"ISHARES VII PLC": {
+"auditor": "Deloitte",
+"end": "2026-07-31",
+"source": "https://mayafiles.tase.co.il/rpdf/1783001-1784000/P1783838-00.pdf"
+},
+"JANUS HENDERSON ICAV": {
+"auditor": "Forvis Mazars",
+"end": "2026-06-30",
+"source": "https://docs.extraetf.com/download/IE0002P9KZW1/en/AR/"
+},
+"JANUS HENDERSON TABULA FUND": {
+"auditor": "Deloitte",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/LU2941599081/en/AR/"
+},
+"JPMORGAN ETFS (IRELAND) ICAV": {
+"auditor": "PwC",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE00004PGEY9/en/AR/"
+},
+"KRANESHARES ICAV": {},
+"LEGAL & GENERAL UCITS ETF PLC": {
+"auditor": "EY",
+"end": "2026-06-30",
+"source": "https://docs.extraetf.com/download/IE00011CA799/en/AR/"
+},
+"M&G (IRELAND) ETF ICAV": {
+"auditor": "EY",
+"end": "2025-12-31",
+"reports": [
+"https://www.mandg.com/dam/investments/common/shared/en/documents/funds-literature/report-annual/mandg-etf-icav-annual-report-and-accounts-eng.pdf"
+],
+"source": "https://www.mandg.com/dam/investments/common/shared/en/documents/funds-literature/report-annual/mandg-etf-icav-annual-report-and-accounts-eng.pdf"
+},
+"MAN ACTIVE ETF ICAV": {},
+"MORGAN STANLEY ETF ICAV": {
+"auditor": "EY",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE000HIVDLU1/en/AR/"
+},
+"MULTI UNITS FRANCE": {
+"auditor": "Deloitte",
+"end": "2025-10-31",
+"source": "https://docs.extraetf.com/download/FR0010010827/en/AR/"
+},
+"MULTI UNITS LUXEMBOURG": {
+"auditor": "PwC",
+"end": "2025-09-30",
+"reports": [
+"https://dokumenty.analizy.pl/pobierz/etf/E_MUL077_A_EUR/RR/2025-09-30",
+"https://www.amundi.lu/dl/doc/annual-report/LU0252633754/ENG/LUX/"
+],
+"source": "https://dokumenty.analizy.pl/pobierz/etf/E_MUL077_A_EUR/RR/2025-09-30"
+},
+"NORDEA ETF ICAV": {},
+"OSSIAM LUX": {
+"auditor": "Deloitte",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/LU0599612842/en/AR/"
+},
+"PACER ETFS ICAV": {},
+"PALMER SQUARE UCITS ICAV": {},
+"PICTET ICAV": {},
+"PIMCO ETFS PLC": {
+"auditor": "Grant Thornton",
+"end": "2026-03-31",
+"source": "https://docs.extraetf.com/download/IE00B4P11460/en/AR/"
+},
+"ROBECO UCITS ICAV": {
+"auditor": "KPMG",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0000LTAD82/en/AR/"
+},
+"ROYAL LONDON UCITS ETF ICAV": {},
+"SCHRODER ETFS ICAV": {
+"auditor": "KPMG",
+"end": "2026-03-31",
+"source": "https://docs.extraetf.com/download/IE0003OZJ573/en/AR/"
+},
+"SEI UCITS ETF ICAV": {},
+"SSGA SPDR ETFS EUROPE I PLC": {
+"auditor": "EY",
+"end": "2026-03-31",
+"source": "https://docs.extraetf.com/download/IE000191HKF0/en/AR/"
+},
+"SSGA SPDR ETFS EUROPE II PLC": {
+"auditor": "EY",
+"end": "2026-03-31",
+"source": "https://docs.extraetf.com/download/IE0006HIE7H2/en/AR/"
+},
+"T. ROWE PRICE ETF ICAV": {},
+"UBS (IRL) ETF PLC": {
+"auditor": "EY",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0003RQ9F90/en/AR/"
+},
+"UBS (IRL) FUND SOLUTIONS": {
+"auditor": "EY",
+"end": "2026-06-30",
+"source": "https://docs.extraetf.com/download/IE0008GBXCA4/en/AR/"
+},
+"UBS (LUX) FUND SOLUTIONS": {
+"auditor": "EY",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/LU0136234068/en/AR/"
+},
+"VANECK ETFS N.V.": {},
+"VANECK UCITS ETFS PLC": {
+"auditor": "Grant Thornton",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0000H445G8/en/AR/"
+},
+"VANGUARD FUNDS PLC": {
+"auditor": "KPMG",
+"end": "2025-06-30",
+"source": "https://docs.extraetf.com/download/IE000128BSS1/en/AR/"
+},
+"WAYSTONE ETF ICAV": {},
+"WISDOMTREE ISSUER ICAV": {
+"auditor": "Deloitte",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE000017NMH7/en/AR/"
+},
+"XTRACKERS": {
+"auditor": "KPMG",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/LU0274208692/en/AR/"
+},
+"XTRACKERS (IE) PLC": {
+"auditor": "KPMG",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/IE0001JH5CB4/en/AR/"
+},
+"XTRACKERS II": {
+"auditor": "KPMG",
+"end": "2025-12-31",
+"source": "https://docs.extraetf.com/download/LU0290355717/en/AR/"
+}
+}
